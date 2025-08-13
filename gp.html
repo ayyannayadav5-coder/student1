@@ -1,0 +1,19 @@
+const student = { 
+    // data property 
+    firstName: 'Krishna', 
+        // accessor property(getter) 
+    get getName() { 
+        return this.firstName; 
+    } 
+};
+// accessing data property 
+console.log(student.firstName); // Krishna 
+// accessing getter methods 
+console.log(student.getName); // Krishna 
+// trying to access as a method 
+console.log(student.getName()); // error 
+In the above program, a getter method getName() is created to access the property of an 
+object. 
+get getName() { 
+return this.firstName; 
+}
